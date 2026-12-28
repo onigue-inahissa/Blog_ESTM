@@ -1,4 +1,5 @@
 import type { ApiComment, ApiTopic } from "@/features/topics/api-types";
+import { getApiUrl } from "@/features/api-config";
 
 export type ParticipationErrorCode =
   | "unauthorized" | "forbidden" | "not-found" | "conflict" | "invalid"
@@ -77,7 +78,7 @@ function mapFieldErrors(body: unknown): Record<string, string[]> {
 }
 
 export function createParticipationRepository(
-  baseUrl: string,
+  baseUrl: string = getApiUrl(),
   fetchImpl: FetchLike = fetch,
 ) {
   const normalizedBase = baseUrl.replace(/\/$/, "");

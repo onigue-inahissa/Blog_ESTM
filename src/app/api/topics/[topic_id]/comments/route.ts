@@ -37,7 +37,7 @@ export async function POST(
     return NextResponse.json({ error: { code: "invalid", message: "Parent invalide." } }, { status: 422 });
   }
   const { topic_id } = await context.params;
-  const repository = createParticipationRepository(process.env.ESTM_BLOG_API_URL ?? "");
+  const repository = createParticipationRepository();
   try {
     const comment = await repository.createComment(topic_id, bearer, key, {
       body: body.body,

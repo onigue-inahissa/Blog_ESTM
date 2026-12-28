@@ -1,4 +1,5 @@
 import type { MediaPolicy } from "./media-types";
+import { getApiUrl } from "@/features/api-config";
 
 export type MediaRepositoryErrorCode =
   | "network"
@@ -40,7 +41,7 @@ export interface MediaRepository {
 }
 
 export function createMediaRepository(
-  baseUrl: string,
+  baseUrl: string = getApiUrl(),
   fetchImpl: FetchLike = fetch,
 ): MediaRepository {
   const normalizedBase = baseUrl.replace(/\/$/, "");

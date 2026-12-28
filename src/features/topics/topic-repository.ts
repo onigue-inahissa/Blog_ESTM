@@ -2,6 +2,7 @@ import { demoTopics } from "@/data/demo-content";
 import type { Topic } from "@/domain/blog";
 import type { Category, Comment, Topic as DomainTopic } from "@/domain/blog";
 import type { ApiCategory, ApiComment, ApiCommentList, ApiTopic, ApiTopicList } from "./api-types";
+import { getApiUrl } from "@/features/api-config";
 
 export interface TopicRepository {
   list(): Promise<Topic[]>;
@@ -92,7 +93,7 @@ export const demoTopicRepository: TopicRepository = {
 };
 
 export function createApiTopicRepository(
-  baseUrl: string,
+  baseUrl: string = getApiUrl(),
   fetchImpl: FetchLike = fetch,
 ): TopicRepository {
   const normalizedBase = baseUrl.replace(/\/$/, "");
@@ -180,5 +181,5 @@ export function createApiTopicRepository(
 }
 
 export const apiTopicRepository: TopicRepository = createApiTopicRepository(
-  process.env.ESTM_BLOG_API_URL ?? "",
+  getApiUrl(),
 );

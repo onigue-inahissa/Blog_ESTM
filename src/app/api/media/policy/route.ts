@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { createMediaRepository, MediaRepositoryError } from "@/features/media/media-repository";
 
 export async function GET() {
-  const repository = createMediaRepository(process.env.ESTM_BLOG_API_URL ?? "");
+  const repository = createMediaRepository();
   try {
     const policy = await repository.getPolicy();
     return NextResponse.json(policy);

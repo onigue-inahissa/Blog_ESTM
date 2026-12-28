@@ -48,7 +48,7 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: { code: "invalid", message: "Saisie invalide." } }, { status: 422 });
   }
 
-  const repository = createParticipationRepository(process.env.ESTM_BLOG_API_URL ?? "");
+  const repository = createParticipationRepository();
   try {
     const topic = await repository.createTopic(bearer, key, {
       title: body.title,

@@ -1,4 +1,5 @@
 import type { AuthSession, PublicUser } from "@/domain/auth";
+import { getApiUrl } from "@/features/api-config";
 
 export type AuthRepositoryErrorCode =
   | "unauthorized"
@@ -65,9 +66,7 @@ function mapFieldErrors(body: unknown): Record<string, string[]> {
 }
 
 function apiUrl(path: string): string {
-  const base = process.env.ESTM_BLOG_API_URL;
-  if (!base) throw new AuthRepositoryError("service-unavailable");
-  return `${base.replace(/\/$/, "")}${path}`;
+  return getApiUrl(path);
 }
 
 export async function login(email: string, credential: string): Promise<AuthSession> {

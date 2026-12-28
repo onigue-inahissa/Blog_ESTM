@@ -38,6 +38,20 @@ npm run build
 
 Choisir un hébergeur compatible avec le serveur Next.js. Configurer le dépôt, la branche, le domaine HTTPS et les variables propres à cette application. Utiliser `npm ci`, puis `npm run build` et `npm start` ou le préréglage Next.js de la plateforme. Conserver la version précédente pour un retour arrière.
 
-La démo fonctionne sans configuration. Pour les données distantes, copier uniquement les noms utiles de `.env.example` vers `.env.local` en développement et utiliser le gestionnaire de secrets de l’hébergeur en production. Voir le [contrat disponible](docs/api-integration.md). Renseigner une URL seule ne change pas la source des données.
+### Déploiement sur Vercel
+
+1. Importer le dépôt dans Vercel ou ouvrir le projet existant.
+2. Dans **Project Settings > Environment Variables**, ajouter :
+
+   ```text
+   ESTM_BLOG_API_URL=https://api-blog-estm.artist-dev.com
+   ```
+
+3. Activer cette variable pour **Production**, **Preview** et **Development**.
+4. Conserver le nom sans préfixe `NEXT_PUBLIC_` : `ESTM_BLOG_API_URL` reste une configuration serveur. Aucun secret ou clé n'est nécessaire pour les routes publiques.
+5. Si l'API exige une clé technique pour une opération privée prévue ultérieurement, ajouter éventuellement `ESTM_BLOG_API_KEY` dans le même gestionnaire d'environnement, uniquement côté serveur. Ne jamais donner à cette clé un préfixe `NEXT_PUBLIC_`, ni la combiner avec l'identité ou le jeton de session d'un membre.
+6. Depuis **Deployments**, lancer un nouveau déploiement ou utiliser **Redeploy** afin que les nouvelles variables soient prises en compte.
+
+L'API est publiquement accessible sur `https://api-blog-estm.artist-dev.com`. Si `ESTM_BLOG_API_URL` est absente, l'application utilise désormais cette URL par défaut.
 
 Sur l’URL publiée, vérifier la liste, un lien direct, la page introuvable et le rendu mobile. Une fois les comptes raccordés, vérifier aussi l’inscription, la connexion, l’identité des publications et la déconnexion.
