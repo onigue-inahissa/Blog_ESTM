@@ -1,0 +1,14 @@
+.signupPage {
+  width: min(calc(100% - var(--space-6)), var(--layout-message-max));
+  max-width: var(--layout-reading-max);
+  margin: var(--space-8) auto;
+  padding: var(--space-6);
+  border: var(--border-width-default) solid var(--color-border);
+  border-top: var(--border-width-strong) solid var(--color-brand-green);
+  border-radius: var(--radius-large);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-raised);
+}
+.signupPage h1 { margin-bottom: var(--space-5); color: var(--color-brand-green); }
+.signupPage > p { margin-top: var(--space-4); text-align: center; }
+.signupPage > p a { color: var(--color-brand-blue); font-weight: var(--font-weight-strong); }

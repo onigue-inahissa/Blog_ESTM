@@ -1,0 +1,12 @@
+.page {
+  width: min(calc(100% - var(--space-6)), var(--layout-reading-max));
+  margin-inline: auto;
+  margin-block: var(--space-6);
+  padding: var(--space-6);
+  border: var(--border-width-default) solid var(--color-border);
+  border-top: var(--border-width-strong) solid var(--color-brand-blue);
+  border-radius: var(--radius-large);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-raised);
+}
+.page h1 { margin-bottom: var(--space-5); color: var(--color-brand-blue); }

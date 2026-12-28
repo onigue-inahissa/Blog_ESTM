@@ -1,0 +1,27 @@
+.loading {
+  width: min(calc(100% - var(--space-6)), var(--layout-content-max));
+  margin-inline: auto;
+  padding: var(--space-6) 0;
+}
+.loading::before {
+  content: "";
+  display: block;
+  width: var(--size-loading-line);
+  height: var(--border-width-strong);
+  margin-bottom: var(--space-4);
+  background: var(--color-brand-green);
+}
+
+.label {
+  margin-bottom: var(--space-4);
+}
+
+.skeleton {
+  height: var(--size-loading-card);
+  margin-bottom: var(--space-4);
+  border-radius: var(--radius-surface);
+  background: linear-gradient(90deg, var(--color-border), var(--color-brand-blue-soft), var(--color-border));
+  background-size: 200% 100%;
+  animation: shimmer var(--motion-loading) var(--motion-ease-standard) infinite;
+}
+@keyframes shimmer { to { background-position: -200% 0; } }

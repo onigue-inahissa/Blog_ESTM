@@ -1,0 +1,10 @@
+.form { display: grid; gap: var(--space-5); }
+.field { display: grid; gap: var(--space-2); }
+.field label { font-weight: var(--font-weight-strong); }
+.field input { width: 100%; min-height: 3rem; padding: var(--space-3) var(--space-4); border: var(--border-width-default) solid var(--color-border-strong); border-radius: var(--radius-control); background: var(--color-surface); color: var(--color-text); }
+.field input[aria-invalid="true"] { border-color: var(--color-brand-green); box-shadow: 0 0 0 var(--border-width-default) var(--color-brand-blue-soft); }
+.error { color: var(--color-brand-green); font-weight: var(--font-weight-strong); }
+.alert { padding: var(--space-3); border: var(--border-width-strong) solid var(--color-brand-green); border-radius: var(--radius-surface); background: var(--color-brand-blue-soft); }
+.submit { min-height: 2.75rem; padding: var(--space-3) var(--space-4); border: var(--border-width-default) solid var(--color-brand-green); border-radius: var(--radius-control); background: var(--color-brand-green); color: var(--color-on-brand); font: inherit; font-weight: var(--font-weight-strong); cursor: pointer; }
+.submit:hover:not(:disabled) { background: var(--color-brand-green-hover); }
+.submit:disabled { cursor: not-allowed; opacity: 0.65; }

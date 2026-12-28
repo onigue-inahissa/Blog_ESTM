@@ -1,0 +1,80 @@
+.page {
+  width: min(calc(100% - var(--space-6)), var(--layout-reading-max));
+  margin-inline: auto;
+  padding: var(--space-6) 0;
+}
+
+.page > a {
+  display: inline-block;
+  margin-bottom: var(--space-6);
+  color: var(--color-brand-blue);
+  font-weight: var(--font-weight-strong);
+}
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+.breadcrumb a { color: var(--color-brand-blue); font-weight: var(--font-weight-medium); }
+.kicker {
+  margin-bottom: var(--space-3);
+  color: var(--color-brand-green);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-strong);
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: uppercase;
+}
+.article h1 { max-width: 38rem; font-size: var(--font-size-institution); }
+.body { max-width: var(--layout-reading-max); font-size: var(--font-size-title); line-height: 1.8; white-space: pre-wrap; }
+
+.page article,
+.comments {
+  padding: var(--space-5);
+  border: var(--border-width-default) solid var(--color-border);
+  border-top: var(--border-width-strong) solid var(--color-brand-blue);
+  border-radius: var(--radius-surface);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-surface);
+}
+
+.page h1 {
+  margin: var(--space-2) 0;
+  line-height: var(--line-height-heading);
+}
+
+.meta {
+  margin-bottom: var(--space-5);
+  color: var(--color-text-muted);
+}
+
+.comments {
+  margin-top: var(--space-5);
+}
+
+.comments h2 {
+  margin-bottom: var(--space-2);
+  color: var(--color-brand-green);
+}
+
+.comments > article {
+  margin-top: var(--space-3);
+  padding: var(--space-4);
+  border: var(--border-width-default) solid var(--color-border);
+  border-radius: var(--radius-control);
+  background: var(--color-canvas);
+  box-shadow: none;
+}
+.comments > article > p:first-child {
+  color: var(--color-brand-blue);
+  font-weight: var(--font-weight-strong);
+}
+
+.commentError {
+  color: var(--color-brand-blue);
+  font-weight: var(--font-weight-strong);
+  margin-bottom: var(--space-3);
+}

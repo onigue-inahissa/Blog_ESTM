@@ -1,0 +1,111 @@
+:root {
+  /* Couleurs sémantiques neutres. Les couleurs de catégories restent des données métier. */
+  --color-canvas: #f4f7f6;
+  --color-surface: #ffffff;
+  --color-text: #1f2933;
+  --color-text-muted: #59636e;
+  --color-border: #d8e0dc;
+  --color-border-strong: #aab7b1;
+  --color-brand-blue: #18428a;
+  --color-brand-blue-hover: #123773;
+  --color-brand-blue-soft: #eef3fb;
+  --color-brand-green: #26693d;
+  --color-brand-green-hover: #1d5731;
+  --color-brand-green-secondary: #427d55;
+  --color-brand-green-accent: #00903e;
+  --color-focus: #18428a;
+  --color-danger-soft: #fff5f5;
+  --color-danger: #b42318;
+  --color-success-soft: #edf7f0;
+  --color-on-brand: #ffffff;
+  --color-on-brand-muted: rgb(255 255 255 / 88%);
+  --color-on-brand-subtle: rgb(255 255 255 / 18%);
+  --color-on-brand-faint: rgb(255 255 255 / 10%);
+  --color-institution-accent: #73d49a;
+
+  /* Typographie */
+  --font-family-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-size-xs: 0.8125rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-title: 1.125rem;
+  --font-size-display: clamp(2.25rem, 7vw, 4.25rem);
+  --font-size-institution: clamp(1.75rem, 5vw, 2.5rem);
+  --font-size-card-title: clamp(1.25rem, 2vw, 1.625rem);
+  --font-weight-medium: 600;
+  --font-weight-strong: 700;
+  --font-weight-black: 800;
+  --line-height-body: 1.6;
+  --line-height-display: 1.05;
+  --line-height-heading: 1.15;
+  --line-height-tight: 1.25;
+  --letter-spacing-wide: 0.04em;
+  --letter-spacing-brand: 0.08em;
+
+  /* Espacements */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+
+  /* Formes, bordures et profondeur */
+  --border-width-default: 0.0625rem;
+  --border-width-strong: 0.125rem;
+  --focus-ring-width: 0.1875rem;
+  --focus-ring-offset: 0.1875rem;
+  --radius-surface: 0.75rem;
+  --radius-control: 0.5rem;
+  --radius-large: 1.25rem;
+  --radius-pill: 999px;
+  --radius-round: 50%;
+  --shadow-surface: 0 0.125rem 0.75rem rgb(31 41 51 / 8%);
+  --shadow-raised: 0 0.75rem 2rem rgb(24 66 138 / 14%);
+  --shadow-card-hover: 0 1rem 2.25rem rgb(31 41 51 / 16%);
+  --shadow-header: 0 0.25rem 1.25rem rgb(31 41 51 / 5%);
+  --gradient-institution: linear-gradient(135deg, #18428a 0%, #123773 68%, #26693d 100%);
+  --gradient-hero-green: linear-gradient(135deg, rgb(38 105 61 / 92%), rgb(0 144 62 / 72%));
+
+  /* Mouvement */
+  --motion-fast: 120ms;
+  --motion-loading: 1.4s;
+  --motion-reduced: 0.01ms;
+  --motion-ease-standard: ease;
+
+  /* Contraintes partagées */
+  --size-category-dot: 0.75rem;
+  --size-loading-card: 7rem;
+  --size-loading-title: 2.5rem;
+  --size-loading-body: 14rem;
+  --size-account-bar: 3.5rem;
+  --size-account-control: 2.25rem;
+  --size-header: 5.25rem;
+  --size-brand-mark: 3.25rem;
+  --size-control: 2.75rem;
+  --size-control-small: 2.5rem;
+  --size-control-large: 3rem;
+  --size-hero-mark: 10.5rem;
+  --size-hero-accent: 0.75rem;
+  --size-motif-large: 19rem;
+  --size-motif-small: 10rem;
+  --offset-motif-negative-x: -8rem;
+  --offset-motif-negative-y: -10rem;
+  --offset-motif-right: 8rem;
+  --offset-motif-bottom: -7rem;
+  --size-header-shadow: 0.25rem;
+  --size-loading-line: 4rem;
+  --size-category-badge: max-content;
+  --layout-content-max: 68rem;
+  --layout-reading-max: 46rem;
+  --layout-message-max: 40rem;
+  --layout-copy-max: 48rem;
+  --layout-sidebar-min: 13rem;
+  --layout-sidebar-max: 16rem;
+  --skip-link-hidden-offset: -5rem;
+  --layer-skip-link: 10;
+  --layer-site-header: 5;
+  --layer-hero-mark: 1;
+}

@@ -1,0 +1,25 @@
+.loading {
+  width: min(calc(100% - var(--space-6)), var(--layout-reading-max));
+  margin-inline: auto;
+  padding: var(--space-6) 0;
+}
+
+.label {
+  margin-bottom: var(--space-4);
+}
+
+.skeletonTitle,
+.skeletonBody {
+  border-radius: var(--radius-surface);
+  background: linear-gradient(90deg, var(--color-border), var(--color-brand-blue-soft), var(--color-border));
+}
+
+.skeletonTitle {
+  width: 70%;
+  height: var(--size-loading-title);
+  margin-bottom: var(--space-4);
+}
+
+.skeletonBody {
+  height: var(--size-loading-body);
+}

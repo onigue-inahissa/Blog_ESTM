@@ -1,0 +1,50 @@
+.navigation h2 {
+  margin-bottom: var(--space-3);
+  color: var(--color-brand-green);
+  font-size: var(--font-size-base);
+}
+
+.navigation {
+  position: sticky;
+  top: var(--space-5);
+  align-self: start;
+  padding: var(--space-4);
+  border: var(--border-width-default) solid var(--color-border);
+  border-radius: var(--radius-large);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-surface);
+}
+
+.navigation ul {
+  display: grid;
+  gap: var(--space-3);
+  list-style: none;
+}
+
+.navigation a {
+  display: block;
+  border-left: var(--border-width-strong) solid transparent;
+  padding: var(--space-2) var(--space-3);
+  border-radius: 0 var(--radius-control) var(--radius-control) 0;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.navigation a:hover {
+  border-left-color: var(--color-brand-green);
+  background: var(--color-brand-blue-soft);
+  color: var(--color-brand-blue);
+}
+
+@media (max-width: 46rem) {
+  .navigation ul {
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    overflow-x: auto;
+    padding-bottom: var(--space-2);
+  }
+  .navigation a {
+    border: var(--border-width-default) solid var(--color-border);
+    border-radius: var(--radius-pill);
+  }
+}
